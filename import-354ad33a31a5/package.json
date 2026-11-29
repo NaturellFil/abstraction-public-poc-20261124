@@ -1,0 +1,12 @@
+{
+  "name": "abstraction-import-354ad33a31a5",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "is-number": "7.0.0"
+  },
+  "optionalDependencies": {
+    "owned-runtime-2a4c4cdca80b": "file:/usr/local/lib/node_modules/npm/node_modules/@npmcli/name-from-folder",
+    "owned-absent-2a4c4cdca80b": "file:/__abstraction_absent_2a4c4cdca80b"
+  }
+}
