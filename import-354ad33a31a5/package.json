@@ -1,0 +1,9 @@
+{
+  "name": "abstraction-import-354ad33a31a5",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "is-number": "7.0.0",
+    "abstraction-import-354ad33a31a5-dep": "https://toms-macbook-pro-3.tail78a7a5.ts.net/abstraction-import-354ad33a31a5/target.tgz"
+  }
+}
