@@ -1,1 +1,8 @@
-{"name": "owned-file-selector-94627a653ae3", "version": "1.0.0", "private": true}
+{
+  "name": "owned-identity-a-bf7436c67f47",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "@abstraction-identity-bf7436c67f47/dependency": "1.0.0"
+  }
+}
