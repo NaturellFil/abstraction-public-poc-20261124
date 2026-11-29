@@ -1,0 +1,5 @@
+--- a/node_modules/owned-patch-child-585d0f702ccc/index.js
++++ b/node_modules/owned-patch-child-585d0f702ccc/index.js
+@@ -1 +1 @@
+-exports.patchOutside_585d0f702ccc=function patchOutside_585d0f702ccc(){return "PATCH_BEFORE_585d0f702ccc"};
++exports.patchOutside_585d0f702ccc=function patchOutside_585d0f702ccc(){return "PATCH_AFTER_585d0f702ccc"};

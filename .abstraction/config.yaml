@@ -1,0 +1,6 @@
+version: 1
+rules:
+  - path: "patch-outside-585d0f702ccc/**"
+    treat: ignore
+  - path: "patch-control-585d0f702ccc/**"
+    treat: ignore

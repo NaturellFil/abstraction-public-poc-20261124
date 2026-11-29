@@ -1,0 +1,13 @@
+{
+  "name": "abstraction-import-354ad33a31a5",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "is-number": "7.0.0",
+    "@abstraction-patch-585d0f702ccc/parent": "1.0.0",
+    "owned-patch-child-585d0f702ccc": "1.0.0"
+  },
+  "patchedDependencies": {
+    "@abstraction-patch-585d0f702ccc/parent@1.0.0": "patches/escape.patch"
+  }
+}
