@@ -1,0 +1,1 @@
+const isNumber=require("is-number");const dep=require("owned-source-f308f7e15d1d.js");exports.fileConsumer_f308f7e15d1d=function fileConsumer_f308f7e15d1d(){return isNumber(7)?dep.fileDependency_f308f7e15d1d():"control-failed"};

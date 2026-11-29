@@ -1,0 +1,4 @@
+version: 1
+rules:
+  - path: "outside-f308f7e15d1d.txt"
+    treat: ignore
