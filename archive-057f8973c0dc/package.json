@@ -1,0 +1,8 @@
+{
+  "name": "owned-archive-root-057f8973c0dc",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "@abstraction-archive-057f8973c0dc/dependency": "1.0.0"
+  }
+}

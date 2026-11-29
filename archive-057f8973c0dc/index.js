@@ -1,0 +1,1 @@
+const a=require("@abstraction-archive-057f8973c0dc/dependency/control");const b=require("@abstraction-archive-057f8973c0dc/dependency");exports.archiveConsumer_057f8973c0dc=function archiveConsumer_057f8973c0dc(){return a.archivePlain_057f8973c0dc()+b.archiveLinked_057f8973c0dc()};
