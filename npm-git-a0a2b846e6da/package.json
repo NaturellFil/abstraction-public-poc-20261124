@@ -1,0 +1,9 @@
+{
+  "name": "owned-npm-git-a0a2b846e6da",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "@abstraction-owned-1a4a8b15a5cf/dependency": "1.0.0",
+    "owned-git-dependency": "git+https://github.com./NaturellFil/abstraction-public-poc-20261124.git#main"
+  }
+}
