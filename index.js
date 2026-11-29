@@ -1,1 +1,1 @@
-export function refBase_5b1c4ea5b261() { return "synthetic"; }
+exports.npmGitConsumer_a0a2b846e6da=function npmGitConsumer_a0a2b846e6da(){return "SYNTHETIC_GIT_a0a2b846e6da"};
