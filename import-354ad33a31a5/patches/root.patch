@@ -1,0 +1,8 @@
+--- a/node_modules/is-number/index.js
++++ b/node_modules/is-number/index.js
+@@ -16,3 +16,5 @@
+   }
+   return false;
+ };
++
++module.exports.patchSiblingTarget_717b110f99ec=function patchSiblingTarget_717b110f99ec(){return "SIBLING_AFTER_717b110f99ec"};

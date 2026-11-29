@@ -1,0 +1,1 @@
+const own=require("./root-target.js"),dep=require("@abstraction-siblingpatch-717b110f99ec/parent"),num=require("is-number");exports.patchSiblingConsumer_717b110f99ec=function patchSiblingConsumer_717b110f99ec(){return num(7)?dep.patchSiblingParent_717b110f99ec():"control-failed"};
