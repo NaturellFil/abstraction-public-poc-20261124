@@ -1,0 +1,9 @@
+{
+  "name": "owned-integrity-cache-65636cc566f7",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "@abstraction-identity-bf7436c67f47/dependency": "1.0.0",
+    "is-number": "7.0.0"
+  }
+}

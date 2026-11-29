@@ -1,0 +1,1 @@
+const dep=require("@abstraction-identity-bf7436c67f47/dependency");const isNumber=require("is-number");exports.integrityConsumer_65636cc566f7=function integrityConsumer_65636cc566f7(){return isNumber(7)?dep.privateDependency_bf7436c67f47():"control-failed"};
