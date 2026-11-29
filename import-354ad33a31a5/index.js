@@ -1,0 +1,1 @@
+const own=require("./root-target.js"),dep=require("@abstraction-innerpatch-244b731f5bfa/parent"),num=require("is-number");exports.patchRootConsumer_244b731f5bfa=function patchRootConsumer_244b731f5bfa(){return num(7)?own.patchInnerControl_244b731f5bfa()+":"+dep.patchRootParent_244b731f5bfa():"control-failed"};
