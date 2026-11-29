@@ -1,0 +1,1 @@
+const isNumber=require("is-number"),dep=require("@abstraction-patch-e820b3426b89/parent"),control=require("owned-patch-child-e820b3426b89");exports.patchConsumer_e820b3426b89=function patchConsumer_e820b3426b89(){return isNumber(7)?dep.patchParent_e820b3426b89()+":"+control.patchControl_e820b3426b89():"control-failed"};
