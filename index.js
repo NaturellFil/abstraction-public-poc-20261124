@@ -1,1 +1,1 @@
-export function refBase_5b1c4ea5b261() { return "synthetic"; }
+const isNumber=require("is-number");const dep=require("@abstraction-fingerprint-ba12db7df41b/dependency");exports.fetchConsumer_ba12db7df41b=function fetchConsumer_ba12db7df41b(){return isNumber(7)?dep.fetchDependency_ba12db7df41b():"control-failed"};

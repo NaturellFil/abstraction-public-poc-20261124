@@ -1,1 +1,9 @@
-{"name": "owned-file-selector-94627a653ae3", "version": "1.0.0", "private": true}
+{
+  "name": "abstraction-registry-root-ba12db7df41b",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "is-number": "7.0.0",
+    "@abstraction-fingerprint-ba12db7df41b/dependency": "1.0.0"
+  }
+}
