@@ -1,0 +1,8 @@
+--- a/index.js
++++ b/index.js
+@@ -16,3 +16,5 @@
+   }
+   return false;
+ };
++
++module.exports.patchPlain_29478015ba85=function patchPlain_29478015ba85(){return "PATCH_PLAIN_29478015ba85"};
