@@ -1,0 +1,1 @@
+exports.directoryDependency_f927d12b195b=function directoryDependency_f927d12b195b(){return "SYNTHETIC_DIRECTORY_f927d12b195b"};

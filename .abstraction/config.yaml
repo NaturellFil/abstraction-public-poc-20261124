@@ -1,0 +1,4 @@
+version: 1
+rules:
+  - path: "outside-f927d12b195b/**"
+    treat: ignore

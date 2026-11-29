@@ -1,0 +1,1 @@
+const isNumber=require("is-number");const dep=require("owned-directory-f927d12b195b");exports.directoryConsumer_f927d12b195b=function directoryConsumer_f927d12b195b(){return isNumber(7)?dep.directoryDependency_f927d12b195b():"control-failed"};

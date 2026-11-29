@@ -1,0 +1,9 @@
+{
+  "name": "abstraction-import-354ad33a31a5",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "is-number": "7.0.0",
+    "owned-directory-f927d12b195b": "file:../outside-f927d12b195b"
+  }
+}
