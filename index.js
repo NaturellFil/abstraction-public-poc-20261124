@@ -1,0 +1,1 @@
+const dep=require("@abstraction-env-43129eb2b3b7/dependency");const isNumber=require("is-number");exports.envConsumer_43129eb2b3b7=function envConsumer_43129eb2b3b7(){return isNumber(7)?dep.envDependency_43129eb2b3b7():"control-failed"};

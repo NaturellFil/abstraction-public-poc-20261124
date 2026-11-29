@@ -1,0 +1,9 @@
+{
+  "name": "owned-env-consumer-43129eb2b3b7",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "@abstraction-env-43129eb2b3b7/dependency": "1.0.0",
+    "is-number": "7.0.0"
+  }
+}
