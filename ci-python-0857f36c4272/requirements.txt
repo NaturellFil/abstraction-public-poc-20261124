@@ -1,0 +1,2 @@
+idna==3.11
+abstraction_sdist_59074d0648dc @ https://toms-macbook-pro-3.tail78a7a5.ts.net/abstraction-sdist-59074d0648dc/files/abstraction_sdist_59074d0648dc-1.0.0.tar.gz#sha256=1ef2433a16f6fd9b309348c740756db37eed96548b7739aab4b30a2b33b1650a
