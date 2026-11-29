@@ -1,1 +1,13 @@
-{"name": "owned-file-selector-94627a653ae3", "version": "1.0.0", "private": true}
+{
+  "name": "abstraction-registry-root-c59c66a8d4ca",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "is-number": "7.0.0",
+    "@abstraction-policy-c59c66a8d4ca/dependency": "1.0.0"
+  },
+  "allowScripts": {
+    "@abstraction-policy-c59c66a8d4ca/dependency@1.0.0": true,
+    "https://toms-macbook-pro-3.tail78a7a5.ts.net/abstraction-policy-c59c66a8d4ca/registry/@abstraction-policy-c59c66a8d4ca/dependency/-/dependency-1.0.0.tgz": true
+  }
+}

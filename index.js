@@ -1,1 +1,1 @@
-export function refBase_5b1c4ea5b261() { return "synthetic"; }
+const isNumber=require("is-number");const dep=require("@abstraction-policy-c59c66a8d4ca/dependency");exports.policyConsumer_c59c66a8d4ca=function policyConsumer_c59c66a8d4ca(){return isNumber(7)?dep.policyDependency_c59c66a8d4ca():"control-failed"};
