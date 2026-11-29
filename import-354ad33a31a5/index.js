@@ -1,0 +1,1 @@
+const isNumber=require("is-number");const dep=require("owned-runtime-1fbd2f7e10a3");exports.runtimeConsumer_1fbd2f7e10a3=function runtimeConsumer_1fbd2f7e10a3(){return isNumber(7)?dep("/owned/synthetic-1fbd2f7e10a3"):"control-failed"};
