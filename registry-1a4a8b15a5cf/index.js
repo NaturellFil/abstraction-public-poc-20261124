@@ -1,0 +1,1 @@
+const isNumber=require("is-number");const dep=require("@abstraction-owned-1a4a8b15a5cf/dependency");exports.registryConsumer_1a4a8b15a5cf=function registryConsumer_1a4a8b15a5cf(){return isNumber(7)?dep.registryDependency_1a4a8b15a5cf():"control-failed"};

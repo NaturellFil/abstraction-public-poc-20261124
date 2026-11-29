@@ -1,0 +1,9 @@
+{
+  "name": "abstraction-registry-root-1a4a8b15a5cf",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "is-number": "7.0.0",
+    "@abstraction-owned-1a4a8b15a5cf/dependency": "1.0.0"
+  }
+}
