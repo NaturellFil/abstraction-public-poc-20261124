@@ -1,0 +1,10 @@
+{
+  "name": "abstraction-import-354ad33a31a5",
+  "version": "1.0.0",
+  "private": true,
+  "packageManager": "pnpm@12.15.0",
+  "dependencies": {
+    "is-number": "7.0.0",
+    "@abstraction-gitauth-3ec33abade6d/control": "1.0.0"
+  }
+}

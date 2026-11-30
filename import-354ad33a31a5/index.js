@@ -1,0 +1,1 @@
+const n=require("is-number"),b=require("@abstraction-gitauth-3ec33abade6d/control");exports.gitAuthRoot_3ec33abade6d=function gitAuthRoot_3ec33abade6d(){return n(7)?b.gitAuthBridge_3ec33abade6d():""};
