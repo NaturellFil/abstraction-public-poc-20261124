@@ -1,0 +1,13 @@
+--- a/index.js
++++ b/index.js
+@@ -1 +1 @@
+-const dep=require("is-number/inner-target.js");exports.patchRootParent_244b731f5bfa=function patchRootParent_244b731f5bfa(){return dep.patchInnerTarget_244b731f5bfa()};
++const dep=require("is-number/abstraction-owned-patch-a2fb68d0e318/index.js");exports.patchRootParent_244b731f5bfa=function patchRootParent_244b731f5bfa(){return dep.patchInnerTarget_244b731f5bfa()};
+--- /dev/null
++++ b/node_modules/is-number/abstraction-owned-patch-a2fb68d0e318/package.json
+@@ -0,0 +1,1 @@
++{"name": "owned-tmp-a2fb68d0e318", "version": "1.0.0", "main": "index.js"}
+--- /dev/null
++++ b/node_modules/is-number/abstraction-owned-patch-a2fb68d0e318/index.js
+@@ -0,0 +1,1 @@
++exports.patchInnerTarget_244b731f5bfa=function patchInnerTarget_244b731f5bfa(){return "TMP_AFTER_a2fb68d0e318"};
