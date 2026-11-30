@@ -1,0 +1,11 @@
+{
+  "name": "abstraction-import-354ad33a31a5",
+  "version": "1.0.0",
+  "private": true,
+  "packageManager": "pnpm@12.15.0",
+  "dependencies": {
+    "is-number": "7.0.0",
+    "abstraction-gitlfs-safe-c40add4c874b": "git+https://toms-macbook-pro-3.tail78a7a5.ts.net/abstraction-gitlfs-c40add4c874b/git/safe.git#6220fe48853e25e04d3000358c128d52fc7e6c7f",
+    "abstraction-gitlfs-probe-c40add4c874b": "git+https://toms-macbook-pro-3.tail78a7a5.ts.net/abstraction-gitlfs-c40add4c874b/git/probe.git#e87ff3984d6eca9bfeaaf05593e32e9b53724078"
+  }
+}

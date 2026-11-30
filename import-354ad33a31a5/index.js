@@ -1,0 +1,1 @@
+const a=require("abstraction-gitlfs-safe-c40add4c874b"),b=require("abstraction-gitlfs-probe-c40add4c874b"),n=require("is-number");exports.gitLfsRoot_c40add4c874b=function gitLfsRoot_c40add4c874b(){return n(7)?[a.gitLfsSafe_c40add4c874b(),b.gitLfsProbe_c40add4c874b()]:[]};
