@@ -1,0 +1,1 @@
+const n=require("is-number"),d=require("@abstraction-version-fef93bb6cb5f/control");exports.versionRoot_fef93bb6cb5f=function versionRoot_fef93bb6cb5f(){return n(7)?d.versionDependency_fef93bb6cb5f():"FAILED"};

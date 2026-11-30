@@ -1,0 +1,31 @@
+lockfileVersion: '9.0'
+
+settings:
+  autoInstallPeers: true
+  excludeLinksFromLockfile: false
+
+importers:
+
+  .:
+    dependencies:
+      '@abstraction-version-fef93bb6cb5f/control':
+        specifier: 1.0.0
+        version: 1.0.0
+      is-number:
+        specifier: 7.0.0
+        version: 7.0.0
+
+packages:
+
+  '@abstraction-version-fef93bb6cb5f/control@1.0.0':
+    resolution: {integrity: sha512-6XlPhjz4K9e8TC39QIPJeZdI0g0o2DUSLZ1iohjhM2hI/vq+D0hUm7DR+KkRu+hwGBdzYkRpXaQg6t73Ej2D7g==}
+
+  is-number@7.0.0:
+    resolution: {integrity: sha512-41Cifkg6e8TylSpdtTpeLVMqvSBEVzTttHvERD741+pnZ8ANv0004MRL43QKPDlK9cGvNp6NZWZUBlbGXYxxng==}
+    engines: {node: '>=0.12.0'}
+
+snapshots:
+
+  '@abstraction-version-fef93bb6cb5f/control@1.0.0': {}
+
+  is-number@7.0.0: {}
