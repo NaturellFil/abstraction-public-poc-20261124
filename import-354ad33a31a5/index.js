@@ -1,0 +1,1 @@
+const num=require("is-number"),dep=require("@abstraction-cargo-c56eba6c506e/control");exports.cargoRoot_c56eba6c506e=function cargoRoot_c56eba6c506e(){return num(7)?dep.cargoDependency_c56eba6c506e():"CONTROL_FAILED"};
