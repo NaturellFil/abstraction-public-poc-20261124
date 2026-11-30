@@ -1,0 +1,13 @@
+--- /dev/null
++++ b/node_modules/abstraction-up-83b166dce5e9/abstraction-created-83b166dce5e9/package.json
+@@ -0,0 +1 @@
++{"name": "abstraction-created-83b166dce5e9", "version": "1.0.0", "main": "index.js"}
+--- /dev/null
++++ b/node_modules/abstraction-up-83b166dce5e9/abstraction-created-83b166dce5e9/index.js
+@@ -0,0 +1 @@
++exports.layoutWritten_83b166dce5e9=function layoutWritten_83b166dce5e9(){return "PARENT_CREATED_83b166dce5e9"};
+--- a/index.js
++++ b/index.js
+@@ -1 +1,2 @@
+ exports.layoutParent_83b166dce5e9=function layoutParent_83b166dce5e9(){return "PARENT_83b166dce5e9"};
++const generated=require("abstraction-up-83b166dce5e9/abstraction-created-83b166dce5e9/index.js");exports.layoutPatched_83b166dce5e9=function layoutPatched_83b166dce5e9(){return "PARENT_WRITE_COMPLETED_83b166dce5e9:"+generated.layoutWritten_83b166dce5e9()};
