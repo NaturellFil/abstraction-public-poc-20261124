@@ -1,0 +1,1 @@
+const p=require("@abstraction-layout-56eee3d9dc35/parent"),num=require("is-number");exports.layoutRoot_56eee3d9dc35=function layoutRoot_56eee3d9dc35(){return num(7)?p.layoutPatched_56eee3d9dc35():"CONTROL_FAILED"};

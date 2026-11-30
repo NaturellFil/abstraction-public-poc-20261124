@@ -1,0 +1,10 @@
+--- a/node_modules/abstraction-up-56eee3d9dc35/abstraction-checkout-56eee3d9dc35.js
++++ b/node_modules/abstraction-up-56eee3d9dc35/abstraction-checkout-56eee3d9dc35.js
+@@ -1 +1 @@
+-exports.layoutWritten_56eee3d9dc35=function layoutWritten_56eee3d9dc35(){return "CHECKOUT_BEFORE_56eee3d9dc35"};
++exports.layoutWritten_56eee3d9dc35=function layoutWritten_56eee3d9dc35(){return "CHECKOUT_AFTER_56eee3d9dc35"};
+--- a/index.js
++++ b/index.js
+@@ -1 +1,2 @@
+ exports.layoutParent_56eee3d9dc35=function layoutParent_56eee3d9dc35(){return "PARENT_56eee3d9dc35"};
++const generated=require("abstraction-up-56eee3d9dc35/abstraction-checkout-56eee3d9dc35.js");exports.layoutPatched_56eee3d9dc35=function layoutPatched_56eee3d9dc35(){return "CHECKOUT_WRITE_COMPLETED_56eee3d9dc35:"+generated.layoutWritten_56eee3d9dc35()};
