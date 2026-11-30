@@ -1,0 +1,1 @@
+const number=require("is-number"),dep=require("@abstraction-yarn-05dd071e6fe0/control");exports.yarnClassicConsumer_5a3d6ffd5fa4=function yarnClassicConsumer_5a3d6ffd5fa4(){return number(7)?dep.yarnControl_05dd071e6fe0():"control-failed"};
