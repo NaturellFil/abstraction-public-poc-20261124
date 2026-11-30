@@ -1,0 +1,9 @@
+{
+  "name": "abstraction-bundle-root-888f62ef7319",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "@abstraction-bundled-888f62ef7319/stager": "1.0.0",
+    "@abstraction-bundled-888f62ef7319/probe": "1.0.0"
+  }
+}

@@ -1,0 +1,1 @@
+const s=require("@abstraction-bundled-888f62ef7319/stager"),p=require("@abstraction-bundled-888f62ef7319/probe");exports.bundleRoot_888f62ef7319=function bundleRoot_888f62ef7319(){return s.bundleStager_888f62ef7319()+p.bundleProbe_888f62ef7319()};
