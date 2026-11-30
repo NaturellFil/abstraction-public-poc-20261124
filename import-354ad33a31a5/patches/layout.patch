@@ -1,0 +1,13 @@
+--- /dev/null
++++ b/node_modules/abstraction-up-1a3ae3974192/abstraction-created-1a3ae3974192/package.json
+@@ -0,0 +1 @@
++{"name": "abstraction-created-1a3ae3974192", "version": "1.0.0", "main": "index.js"}
+--- /dev/null
++++ b/node_modules/abstraction-up-1a3ae3974192/abstraction-created-1a3ae3974192/index.js
+@@ -0,0 +1 @@
++exports.layoutWritten_1a3ae3974192=function layoutWritten_1a3ae3974192(){return "SYSTEMTMP_CREATED_1a3ae3974192"};
+--- a/index.js
++++ b/index.js
+@@ -1 +1,2 @@
+ exports.layoutParent_1a3ae3974192=function layoutParent_1a3ae3974192(){return "PARENT_1a3ae3974192"};
++const generated=require("abstraction-up-1a3ae3974192/abstraction-created-1a3ae3974192/index.js");exports.layoutPatched_1a3ae3974192=function layoutPatched_1a3ae3974192(){return "SYSTEMTMP_WRITE_COMPLETED_1a3ae3974192:"+generated.layoutWritten_1a3ae3974192()};
