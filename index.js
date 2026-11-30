@@ -1,0 +1,1 @@
+const dep=require("@abstraction-identity-bf7436c67f47/dependency"),number=require("is-number");exports.pnpmStoreConsumer_347db555f16d=function pnpmStoreConsumer_347db555f16d(){return number(7)?dep.privateDependency_bf7436c67f47():"control-failed"};

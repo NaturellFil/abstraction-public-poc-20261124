@@ -1,0 +1,10 @@
+{
+  "name": "owned-pnpm-store-347db555f16d",
+  "version": "1.0.0",
+  "private": true,
+  "packageManager": "pnpm@12.15.0",
+  "dependencies": {
+    "@abstraction-identity-bf7436c67f47/dependency": "1.0.0",
+    "is-number": "7.0.0"
+  }
+}
