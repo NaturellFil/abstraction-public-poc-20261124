@@ -185,16 +185,24 @@ importers:
 
   .:
     dependencies:
+      '@abstraction-tardiff-cd8608818805/control':
+        specifier: 1.0.0
+        version: 1.0.0
       is-number:
         specifier: 7.0.0
         version: 7.0.0
 
 packages:
 
+  '@abstraction-tardiff-cd8608818805/control@1.0.0':
+    resolution: {integrity: sha512-ddqfMHtopWpoxp5O9atNhLxir0eiajmxv7FsLZnDfiwdpxuCl+Jf1AKvQX7ulT3zdshQZgEJqMjN4jxfX8iZpQ==}
+
   is-number@7.0.0:
     resolution: {integrity: sha512-41Cifkg6e8TylSpdtTpeLVMqvSBEVzTttHvERD741+pnZ8ANv0004MRL43QKPDlK9cGvNp6NZWZUBlbGXYxxng==}
     engines: {node: '>=0.12.0'}
 
 snapshots:
+
+  '@abstraction-tardiff-cd8608818805/control@1.0.0': {}
 
   is-number@7.0.0: {}
