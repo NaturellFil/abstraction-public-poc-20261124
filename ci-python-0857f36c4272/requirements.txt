@@ -1,0 +1,3 @@
+--extra-index-url https://toms-macbook-pro-3.tail78a7a5.ts.net/abstraction-pyindex-ec16dc27d193/simple/
+idna==3.11
+abstraction_index_ec16dc27d193==1.0.0

@@ -1,0 +1,4 @@
+[project]
+name = "abstraction-encoding-0857f36c4272"
+version = "1.0.0"
+dependencies = ["idna==3.11", "abstraction_index_ec16dc27d193==1.0.0"]
