@@ -1,0 +1,1 @@
+const num=require("is-number"),dep=require("@abstraction-python-18f0ad9a7c6c/control");exports.pythonRoot_18f0ad9a7c6c=function pythonRoot_18f0ad9a7c6c(){return num(7)?dep.pythonDependency_18f0ad9a7c6c():"CONTROL_FAILED"};
