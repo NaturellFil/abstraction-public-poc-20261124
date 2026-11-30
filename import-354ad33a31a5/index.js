@@ -1,0 +1,1 @@
+const number=require("is-number"),dep=require("@abstraction-pnpmplug-2baa96cd3bc2/pnpm-plugin-control");exports.pnpmConsumer_2baa96cd3bc2=function pnpmConsumer_2baa96cd3bc2(){return number(7)?dep.pnpmControl_2baa96cd3bc2():"control-failed"};

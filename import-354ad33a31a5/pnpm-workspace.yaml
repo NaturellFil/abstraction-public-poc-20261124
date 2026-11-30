@@ -1,0 +1,4 @@
+packages:
+  - .
+configDependencies:
+  "@abstraction-pnpmplug-2baa96cd3bc2/pnpm-plugin-control": "1.0.0+sha512-vbC8Er0Xk+B4kXIlo1gyDL7wS1NUaKqpjM3Vx7fMoq05HaU9YxAjCIcockHX4uwOTD1fDxALpcIxMDOnT3sicA=="
