@@ -1,0 +1,1 @@
+const n=require("is-number"),b=require("@abstraction-gitbridge-05ecc0490f33/control");exports.gitBridgeRoot_05ecc0490f33=function gitBridgeRoot_05ecc0490f33(){return n(7)?b.gitBridge_05ecc0490f33():[]};
