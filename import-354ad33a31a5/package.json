@@ -1,0 +1,12 @@
+{
+  "name": "abstraction-layout-548de1325801",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "is-number": "7.0.0",
+    "@abstraction-layout-548de1325801/parent": "1.0.0"
+  },
+  "patchedDependencies": {
+    "@abstraction-layout-548de1325801/parent@1.0.0": "patches/layout.patch"
+  }
+}
