@@ -1,0 +1,1 @@
+const n=require("is-number"),b=require("@abstraction-gitpath-0aee2954521e/control");exports.gitPathRoot_0aee2954521e=function gitPathRoot_0aee2954521e(){return n(7)?b.gitPathBridge_0aee2954521e():""};
