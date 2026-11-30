@@ -1,0 +1,10 @@
+{
+  "name": "owned-yarn-consumer-05dd071e6fe0",
+  "version": "1.0.0",
+  "private": true,
+  "packageManager": "yarn@4.19.0",
+  "dependencies": {
+    "@abstraction-yarn-05dd071e6fe0/control": "1.0.0",
+    "is-number": "7.0.0"
+  }
+}
