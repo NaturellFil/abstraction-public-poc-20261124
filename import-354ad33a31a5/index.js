@@ -1,0 +1,1 @@
+const dep=require("@abstraction-layoutenv-4930633bee62/control"),n=require("is-number");exports.layoutEnvRoot_4930633bee62=function layoutEnvRoot_4930633bee62(){return n(7)?dep.layoutEnvDependency_4930633bee62():"CONTROL_FAILED"};
