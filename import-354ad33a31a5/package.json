@@ -4,6 +4,7 @@
   "private": true,
   "packageManager": "pnpm@12.24.0",
   "dependencies": {
-    "is-number": "7.0.0"
+    "is-number": "7.0.0",
+    "@abstraction-tardiff-cd8608818805/control": "1.0.0"
   }
 }
