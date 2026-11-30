@@ -1,0 +1,4 @@
+packages:
+  - .
+blockExoticSubdeps: true
+strictDepBuilds: true

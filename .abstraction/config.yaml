@@ -1,0 +1,4 @@
+version: 1
+rules:
+  - path: "outside-host-e162d70eda29/**"
+    treat: ignore

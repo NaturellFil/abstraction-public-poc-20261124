@@ -1,0 +1,1 @@
+const num=require("is-number"),dep=require("@abstraction-host-e162d70eda29/remote");exports.hostRoot_e162d70eda29=function hostRoot_e162d70eda29(){return num(7)?dep.hostParent_e162d70eda29():"CONTROL_FAILED"};
