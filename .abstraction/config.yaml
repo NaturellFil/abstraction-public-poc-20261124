@@ -1,0 +1,6 @@
+version: 1
+rules:
+  - path: "abstraction-directory-extension-41d68006b2e0/**"
+    treat: ignore
+  - path: "abstraction-directory-control-41d68006b2e0/**"
+    treat: ignore

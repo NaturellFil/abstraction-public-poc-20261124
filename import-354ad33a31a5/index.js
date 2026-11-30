@@ -1,0 +1,1 @@
+const p=require("abstraction-directory-extension-41d68006b2e0"),c=require("abstraction-directory-control-41d68006b2e0");exports.directoryRoot_41d68006b2e0=function directoryRoot_41d68006b2e0(){return p.directoryProbe_41d68006b2e0()+c.directoryControl_41d68006b2e0()};

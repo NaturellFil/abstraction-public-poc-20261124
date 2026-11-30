@@ -1,0 +1,9 @@
+{
+  "name": "abstraction-dirext-root-41d68006b2e0",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "abstraction-directory-extension-41d68006b2e0": "1.0.0",
+    "abstraction-directory-control-41d68006b2e0": "file:../abstraction-directory-control-41d68006b2e0"
+  }
+}
