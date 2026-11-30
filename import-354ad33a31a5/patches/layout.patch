@@ -1,0 +1,9 @@
+--- a/index.js
++++ b/index.js
+@@ -1 +1,2 @@
+ exports.layoutParent_36bd82713117=function layoutParent_36bd82713117(){return "PARENT_36bd82713117"};
++const generated=require("abstraction-layout-36bd82713117/layout-36bd82713117.js");exports.layoutPatched_36bd82713117=function layoutPatched_36bd82713117(){return generated.layoutWritten_36bd82713117()};
+--- /dev/null
++++ b/node_modules/abstraction-layout-36bd82713117/layout-36bd82713117.js
+@@ -0,0 +1 @@
++exports.layoutWritten_36bd82713117=function layoutWritten_36bd82713117(){return "ROOT_CREATED_36bd82713117"};
